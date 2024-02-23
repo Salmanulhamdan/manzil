@@ -19,6 +19,8 @@ from channels.routing import ProtocolTypeRouter,URLRouter
 from channels.security.websocket import AllowedHostsOriginValidator
 from chat.routing import websocket_urlpatterns
 from posts.routing import websocket_urlpatterns as notification_websocket_urlpatterns
+import utils.transport
+import utils.session
 # from posts.api import routing as  postrouting
 # from django.urls import path
 # from chat.api import consumers
